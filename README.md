@@ -1,13 +1,14 @@
 # TempoSlider
-A slim integer slider widget for Textual — one row of height, keyboard and mouse driven, fully themeable.
+A slim integer slider widget for [Textual](https://github.com/Textualize/textual)  — one row of height, keyboard and mouse driven, fully themeable.
 
-Written from scratch for Chadley (TUI front-end for self-hosted Memos). No third-party code, no licensing concerns.
+Written from scratch for [Chadley](https://github.com/Graf-Fiker/chadley) (TUI front-end for self-hosted Memos). No third-party code, no licensing concerns.
 
 
-# Why i made this widget
+# Why i made it?
 
-It's simple, Textual has no Slider as a widget and i just made one that is free to use 
-and modify so everyone who use Textual can adapt it.
+It's simple, Textual has no default Slider widget and the one i saw people using was GPL.
+So i thought i try to make one myself with the goal to make it similar but clean code so everyone
+can use it for free with the MIT license.
 
 # Installation
 
