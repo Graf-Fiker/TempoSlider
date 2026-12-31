@@ -4,6 +4,11 @@ A slim integer slider widget for [Textual](https://github.com/Textualize/textual
 Written from scratch for [Chadley](https://github.com/Graf-Fiker/chadley) (TUI front-end for self-hosted Memos). No third-party code, no licensing concerns.
 
 
+<img width="800" height="450" alt="2026-12-3015-33-06-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/2d496078-4618-40b3-b677-861fe5af525c" />
+
+
+
+
 # Why i made it?
 
 It's simple, Textual has no default Slider widget and the one i saw people using was GPL.
