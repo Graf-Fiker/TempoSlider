@@ -1,4 +1,4 @@
-# Test-Slider
+# Text-Slider
 A slim integer slider widget for [Textual](https://github.com/Textualize/textual)  — one row of height, keyboard and mouse driven, fully themeable.
 
 Written from scratch for [Chadley](https://github.com/Graf-Fiker/chadley) (TUI front-end for self-hosted Memos). No third-party code, no licensing concerns.
